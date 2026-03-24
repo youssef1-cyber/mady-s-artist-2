@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="stylesheet.css" />   <!-- في الـ <head> -->
+    <script src="script.js"></script>   
+  <title>Mady's — Handmade Portrait Art</title>
+
+  <!-- Google Fonts: Playfair Display (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─────────────────────────────────────────
+       NAVBAR
+  ───────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">✦</span>
+        <span>Mady's</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#how-it-works">Process</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark mode toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="toggle-sun">☀</span>
+          <span class="toggle-moon">☾</span>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ─────────────────────────────────────────
+       HERO
+  ───────────────────────────────────────── -->
+  <header class="hero">
+    <!-- Decorative ink strokes (CSS-drawn) -->
+    <div class="hero-bg-decor" aria-hidden="true">
+      <div class="ink-blob ink-blob--1"></div>
+      <div class="ink-blob ink-blob--2"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Hand-drawn. One of a kind.</p>
+      <h1 class="hero-title reveal">
+        Your Story,<br /><em>Drawn by Hand</em>
+      </h1>
+      <p class="hero-sub reveal">
+        We transform your cherished photos into timeless pencil, charcoal,
+        and abstract portraits — crafted by a real human artist.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#order" class="btn btn-primary">Commission a Portrait</a>
+        <a href="#gallery" class="btn btn-ghost">View Gallery</a>
+      </div>
+    </div>
+
+    <!-- Floating portrait frame (decorative) -->
+    <div class="hero-frame reveal" aria-hidden="true">
+      <div class="frame-inner">
+        <img
+          src="https://images.unsplash.com/photo-1620207418302-439b387441b0?w=500&q=80"
+          alt="Example charcoal portrait"
+          loading="lazy"
+        />
+        <div class="frame-badge">Charcoal — Original</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─────────────────────────────────────────
+       STATS STRIP
+  ───────────────────────────────────────── -->
+  <section class="stats-strip">
+    <div class="stat-item"><span class="stat-num">1,200+</span><span class="stat-label">Portraits delivered</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat-item"><span class="stat-num">98%</span><span class="stat-label">Happy clients</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat-item"><span class="stat-num">3</span><span class="stat-label">Unique art styles</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat-item"><span class="stat-num">7–14</span><span class="stat-label">Days turnaround</span></div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       GALLERY
+  ───────────────────────────────────────── -->
+  <section class="section gallery-section" id="gallery">
+    <div class="section-label">Gallery</div>
+    <h2 class="section-title">Handcrafted <em>Masterpieces</em></h2>
+    <p class="section-sub">
+      Each portrait is drawn entirely by hand — no filters, no AI. Just pencil,
+      charcoal, and a deep respect for your story.
+    </p>
+
+    <div class="gallery-grid">
+      <!-- Gallery cards -->
+      <div class="gallery-card" data-style="Pencil Sketch">
+        <img src="WhatsApp Image 2026-03-07 at 11.13.36 PM.jpeg" alt="Pencil portrait example" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-style">Pencil Sketch</span>
+        </div>
+      </div>
+      <div class="gallery-card large" data-style="Charcoal">
+        <img src="2.jpeg" alt="Charcoal portrait example" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-style">Charcoal</span>
+        </div>
+      </div>
+      <div class="gallery-card" data-style="Abstract">
+        <img src="3.jpeg" alt="Abstract portrait example" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-style">Abstract</span>
+        </div>
+      </div>
+      <div class="gallery-card" data-style="Pencil Sketch">
+        <img src="4.jpeg" alt="Pencil portrait example 2" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-style">Pencil Sketch</span>
+        </div>
+      </div>
+      <div class="gallery-card" data-style="pencil drawn">
+        <img src="WhatsApp Image 2026-03-07 at 11.02.30 PM.jpeg" alt="Charcoal portrait example 2" loading="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-style">Charcoal</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       HOW IT WORKS
+  ───────────────────────────────────────── -->
+  <section class="section how-section" id="how-it-works">
+    <div class="how-inner">
+      <div class="section-label">Process</div>
+      <h2 class="section-title">How It <em>Works</em></h2>
+
+      <div class="steps">
+
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <h3>Upload Your Photo</h3>
+            <p>
+              Share any clear photo — a selfie, family shot, or beloved pet.
+              The clearer the image, the more detailed your portrait.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <h3>Choose Your Style</h3>
+            <p>
+              Pick from delicate pencil sketch, dramatic charcoal, or expressive
+              abstract — each has its own unique mood and character.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <h3>Artist Gets to Work</h3>
+            <p>
+              A skilled human artist begins your portrait within 24 hours.
+              You'll receive progress updates and a preview before final delivery.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-body">
+            <h3>Receive Your Art</h3>
+            <p>
+              We ship the original piece worldwide, beautifully framed and
+              ready to hang — plus a high-resolution digital scan.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       PRICING
+  ───────────────────────────────────────── -->
+  <section class="section pricing-section" id="pricing">
+    <div class="section-label">Pricing</div>
+    <h2 class="section-title">Simple, <em>Honest</em> Pricing</h2>
+    <p class="section-sub">No hidden fees. One price covers the original artwork, digital scan & worldwide shipping.</p>
+
+    <div class="pricing-grid">
+
+      <!-- Pencil -->
+      <div class="price-card">
+        <div class="price-icon">✏️</div>
+        <h3 class="price-name">Pencil Sketch</h3>
+        <div class="price-amount">$79</div>
+        <p class="price-desc">Soft graphite lines that capture light and shadow with quiet elegance.</p>
+        <ul class="price-features">
+          <li>A4 / Letter size</li>
+          <li>High-res digital scan</li>
+          <li>1 revision included</li>
+          <li>7–10 day delivery</li>
+        </ul>
+        <a href="#order" class="btn btn-outline">Order Pencil</a>
+      </div>
+
+      <!-- Charcoal (featured) -->
+      <div class="price-card price-card--featured">
+        <div class="price-badge">Most Popular</div>
+        <div class="price-icon">🎨</div>
+        <h3 class="price-name">Charcoal</h3>
+        <div class="price-amount">$129</div>
+        <p class="price-desc">Bold, dramatic strokes with rich contrast — the classic portrait medium.</p>
+        <ul class="price-features">
+          <li>A3 / Tabloid size</li>
+          <li>High-res digital scan</li>
+          <li>2 revisions included</li>
+          <li>Framed & shipped</li>
+          <li>10–14 day delivery</li>
+        </ul>
+        <a href="#order" class="btn btn-primary">Order Charcoal</a>
+      </div>
+
+      <!-- Abstract -->
+      <div class="price-card">
+        <div class="price-icon">🌀</div>
+        <h3 class="price-name">Abstract</h3>
+        <div class="price-amount">$179</div>
+        <p class="price-desc">A creative interpretation — expressive, colourful, and truly one of a kind.</p>
+        <ul class="price-features">
+          <li>A3 / Tabloid size</li>
+          <li>Mixed media on canvas</li>
+          <li>3 revisions included</li>
+          <li>Framed & shipped</li>
+          <li>14 day delivery</li>
+        </ul>
+        <a href="#order" class="btn btn-outline">Order Abstract</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       ORDER FORM
+  ───────────────────────────────────────── -->
+  <section class="section order-section" id="order">
+    <div class="order-inner">
+
+      <div class="order-copy">
+        <div class="section-label">Commission</div>
+        <h2 class="section-title">Start Your <em>Portrait</em></h2>
+        <p>
+          Fill in the form, upload your photo, and we'll be in touch within
+          24 hours to confirm your order and discuss any details.
+        </p>
+
+        <div class="order-promise">
+          <div class="promise-item">
+            <span class="promise-icon">🔒</span>
+            <span>Your photo is private & never shared</span>
+          </div>
+          <div class="promise-item">
+            <span class="promise-icon">💳</span>
+            <span>Secure payment via Stripe</span>
+          </div>
+          <div class="promise-item">
+            <span class="promise-icon">♻️</span>
+            <span>Free revision if you're not happy</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- The order form -->
+      <div class="order-form-wrap">
+        <div class="form-card" id="orderForm">
+
+          <!-- Name -->
+          <div class="form-group">
+            <label class="form-label" for="clientName">Your Name</label>
+            <input
+              class="form-input"
+              type="text"
+              id="clientName"
+              placeholder="e.g. Sarah Mitchell"
+              autocomplete="name"
+            />
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label class="form-label" for="clientEmail">Email Address</label>
+            <input
+              class="form-input"
+              type="email"
+              id="clientEmail"
+              placeholder="you@email.com"
+              autocomplete="email"
+            />
+          </div>
+
+          <!-- Style selector -->
+          <div class="form-group">
+            <label class="form-label">Drawing Style</label>
+            <div class="style-selector" id="styleSelector">
+              <button type="button" class="style-btn active" data-value="pencil">
+                <span class="style-emoji">✏️</span>
+                <span class="style-name">Pencil</span>
+                <span class="style-price">$79</span>
+              </button>
+              <button type="button" class="style-btn" data-value="charcoal">
+                <span class="style-emoji">🎨</span>
+                <span class="style-name">Charcoal</span>
+                <span class="style-price">$129</span>
+              </button>
+              <button type="button" class="style-btn" data-value="abstract">
+                <span class="style-emoji">🌀</span>
+                <span class="style-name">Abstract</span>
+                <span class="style-price">$179</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Photo upload -->
+          <div class="form-group">
+            <label class="form-label">Upload Your Photo</label>
+            <div class="upload-area" id="uploadArea">
+              <input
+                type="file"
+                id="photoInput"
+                accept="image/*"
+                hidden
+              />
+              <!-- Default upload prompt -->
+              <div class="upload-prompt" id="uploadPrompt">
+                <div class="upload-icon">📷</div>
+                <p class="upload-text">Drag & drop your photo here</p>
+                <p class="upload-sub">or <button type="button" class="upload-browse" id="browseBtn">browse files</button></p>
+                <p class="upload-hint">JPEG, PNG or WEBP — max 10 MB</p>
+              </div>
+
+              <!-- Preview (hidden until file selected) -->
+              <div class="upload-preview" id="uploadPreview" hidden>
+                <img id="previewImg" src="" alt="Your photo preview" />
+                <div class="preview-overlay">
+                  <button type="button" class="preview-change" id="changePhoto">Change photo</button>
+                </div>
+                <!-- Loading spinner shown during "upload" -->
+                <div class="upload-loading" id="uploadLoading" hidden>
+                  <div class="spinner"></div>
+                  <p>Processing…</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Notes -->
+          <div class="form-group">
+            <label class="form-label" for="orderNotes">Special Requests <span class="label-optional">(optional)</span></label>
+            <textarea
+              class="form-input form-textarea"
+              id="orderNotes"
+              rows="3"
+              placeholder="e.g. 'Please include my dog in the background' or 'Focus on the eyes'"
+            ></textarea>
+          </div>
+
+          <!-- Submit -->
+          <button type="button" class="btn btn-primary btn-full" id="submitBtn">
+            <span id="submitText">Order Now — Commission My Portrait</span>
+            <span id="submitLoader" hidden>
+              <span class="btn-spinner"></span> Sending…
+            </span>
+          </button>
+
+        </div><!-- /.form-card -->
+
+        <!-- Success state -->
+        <div class="order-success" id="orderSuccess" hidden>
+          <div class="success-icon">✦</div>
+          <h3>Order Received!</h3>
+          <p>
+            Thank you! We'll review your photo and email you within 24 hours to
+            confirm your commission details and payment.
+          </p>
+          <a href="#gallery" class="btn btn-ghost">Explore the Gallery</a>
+        </div>
+
+      </div><!-- /.order-form-wrap -->
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       TESTIMONIALS
+  ───────────────────────────────────────── -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="section-label">Testimonials</div>
+    <h2 class="section-title">Words from <em>Happy Clients</em></h2>
+
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-quote">
+          "I ordered a charcoal portrait of my grandmother for her 80th birthday.
+          She cried when she saw it. Absolutely priceless craftsmanship."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">L</div>
+          <div>
+            <div class="author-name">Layla Hassan</div>
+            <div class="author-location">Dubai, UAE</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card testimonial-card--accent">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-quote">
+          "The abstract style is breathtaking — the artist captured my personality
+          in a way I didn't think was possible. Will order again."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">M</div>
+          <div>
+            <div class="author-name">Marco Bianchi</div>
+            <div class="author-location">Milan, Italy</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-quote">
+          "Ordered a pencil sketch of my dog. The detail in the fur is incredible.
+          Arrived perfectly framed in 9 days. Highly recommend!"
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">J</div>
+          <div>
+            <div class="author-name">Jessica Park</div>
+            <div class="author-location">Seoul, South Korea</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       CONTACT
+  ───────────────────────────────────────── -->
+  <section class="section contact-section" id="contact">
+    <div class="contact-inner">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Get in <em>Touch</em></h2>
+      <p class="section-sub">
+        Have a question before ordering? We'd love to hear from you.
+      </p>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="contact-icon">✉</div>
+          <h4>DM instgram</h4>
+          <a href="mailto:hello@madys.art">madline _artist</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <h4>Phone / WhatsApp</h4>
+          <a href="tel:+201141499521">+201141499521</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">⏰</div>
+          <h4>Response Time</h4>
+          <span>Within 24 hours</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────
+       FOOTER
+  ───────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">✦</span>
+        <span class="footer-name">Mady's</span>
+        <p class="footer-tagline">Handmade portraits. Human touch.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#gallery">Gallery</a>
+        <a href="#how-it-works">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2024 Mady's. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>    
